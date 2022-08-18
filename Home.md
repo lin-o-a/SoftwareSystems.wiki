@@ -1,9 +1,11 @@
 Welcome to the SoftwareSystems wiki!
 
 Github articles:
-1. About microservices 
+1. About SDLC
+https://github.com/lin-o-a/SoftwareSystems/wiki/What-SDLC-is-effective%3F
+2. About microservices 
 https://github.com/lin-o-a/REM-architectureSolution/wiki/Miniservice-architecture-(microservice--mixed-with-monolith-styles)
-2. Property Management project example 
+3. Property Management project example 
 https://github.com/lin-o-a/REM-architectureSolution/wiki/Real-Estate-Management-system-(REM)
 
 Published articles:
