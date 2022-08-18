@@ -55,7 +55,7 @@ The aim is to create defined previously sub-component(sometimes with related sub
 `During analysis and design stages we consult a lot with clients, domain experts and continuously check market trends to produce an effective system`
 ### Post-analysis stage
 * think about clients reaction to the increment(future possible preferences)
-* think about team efficiency(what to improve in SDLC)
+* think about team efficiency(what to improve in SDLC if it is needed)
 
 # Conclusions
 Here is described a variation of possible SDLC. It is important to remember that almost any client and any project are unique with their experience, viewpoints and wishes. There is no silver bullet as Ideal SDLC. Therefore I used to adopt and mix the best practices on-demand by a situation.
