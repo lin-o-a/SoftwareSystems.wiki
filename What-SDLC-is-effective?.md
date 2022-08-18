@@ -26,7 +26,8 @@ Based on domain experts thoughts we define software that covers real users wishe
 The aim is to choose, define and agree on high-level architecture that will be as fast as possible developed/evolved with small efforts.
 Also important to consider system sub-components compatibility and efficiency(look at hardware resources, processor time and space possibly occupied by each sub-component, bandwidth used in communication devices).
 
-3. Development of sub-components phase.
+# 3. Micro process
+Development of sub-components phase.
 It consists of spiral and ADDR micro services Higginbotham lifecycles, Agile/Plan-driven principles.
 The aim is to create defined previously sub-component(sometimes with related sub-components).
 Phases descriptions:
