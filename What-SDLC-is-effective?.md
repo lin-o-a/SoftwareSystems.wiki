@@ -53,7 +53,7 @@ The aim is to create defined previously sub-component(sometimes with related sub
 ### Deployment stage
 * deploy increment to (a) client(s)
 `During analysis and design stages we consult a lot with clients, domain experts and continuously check market trends to produce an effective system`
-### Post-analysis
+### Post-analysis stage
 * think about clients reaction to the increment(future possible preferences)
 * think about team efficiency(what to improve in SDLC)
 
