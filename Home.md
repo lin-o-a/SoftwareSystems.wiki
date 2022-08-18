@@ -14,3 +14,11 @@ https://www.poljs.com/wp-content/uploads/2019/06/POLISH-JOURNAL-OF-SCIENCE-%E2%8
 
 3. O. Linevych. Algorithmic framework for the system of analysis of video materials
 https://ojs.ukrlogos.in.ua/index.php/scientia/article/view/13526
+
+4. O. Linevych. Conceptual framework for the analysis of complex systems". Робота вченого в Україні і світі”, 2021, indexed by Google Scholar
+
+5. O. Linevych. Efficient video analysis framework. "Priority directions of science and technology development”, 2021, indexed by Google Scholar
+https://sci-conf.com.ua/wp-content/uploads/2021/06/PRIORITY-DIRECTIONS-OF-SCIENCE-AND-TECHNOLOGY-DEVELOPMENT-13-15.06.21.pdf
+
+6. O. Linevych. The main issue to achieve success in artificial intelligence systems. Publishing house “ACCENT”; city Sofia, Bulgaria; 2020; indexed by Google Scholar.
+https://sci-conf.com.ua/wp-content/uploads/2020/05/TOPICAL-ISSUES-OF-THE-DEVELOPMENT-OF-MODERN-SCIENCE_6-8.05.20.pdf
