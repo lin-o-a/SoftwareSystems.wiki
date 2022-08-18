@@ -25,4 +25,4 @@ https://sci-conf.com.ua/wp-content/uploads/2020/05/TOPICAL-ISSUES-OF-THE-DEVELOP
 
 7. O. Linevych. "Image recognition algorithms in video systems". "InterConf Scientific publishing center; Great Britain; indexed by Google Scholar.
 
-8. O. Linevych, T. Lichouzova "Search engines for video". 
+8. O. Linevych, T. Lichouzova "Search engines for video". Science journal «Системні технології», September(2021), “B” category.
