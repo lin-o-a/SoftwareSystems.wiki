@@ -1,0 +1,28 @@
+# Introduction
+For about 10 years I investigate of how to build high-standards systems and to hold my team(s) in stressless state without and save from hard deadlines or expensive mistakes.
+
+With time the vision of such successful development process has been created after analysis of dozens articles and books about huge catastrophes (e.g. NASA lander explosion or airline software crash) and best long-live reliable systems XEROX or IBM systems; thinking about own experience regarding big/small system creation and teams/partners collaboration.
+
+This development process is flexible and usually set up according to a system peculiarities, because almost every system is unique and should be treated with care to be useful.
+
+The process contains a mix of Evolutional(established by R. Riordan from Microsoft Corporation 1999) and micro services ADDR lifecycles, some Agile, Plan-Driven and SOA(incl. micro services) concepts.
+
+It will be described in high(namely macro process) and low(namely micro process) level of details similar to Grady Booch (but content of levels will be distinct).
+
+# Macro process
+It consists of waterfall and spiral lifecycle best traits:
+_(first two phases is a part of waterfall)_
+1. Preliminary analysis.
+During this phase we collect requirements, investigate domain theory, consult with domain experts about their future system utilization, analyze marketplace to provide innovative system variations.
+The aim is to comprehend system, find out its aims and boundaries and agree on it with stakeholders.
+
+2. Designing
+So now we have knowledge about domain, some technology ideas and clients wishes.
+Based on it can be designed high-level architecture.
+If to be more precise, based on gathered domain knowledge it is possible to describe system sub-components(parts) in textual form and UML diagrams.
+Also can be defined database model. Then earlier
+Based on marketplace analysis for each sub-component can be chosen the most flexible architecture style that will make changes to the system faster with less efforts.
+Based on domain experts thoughts we define software that covers real users wishes, rather abstract claims.
+The aim is to choose, define and agree on high-level architecture that will be 
+
+3. This phases consists of spiral lifecycle phases.
