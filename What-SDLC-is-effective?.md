@@ -35,16 +35,17 @@ Phases descriptions:
 * if possible, then describe API methods
 * describe from scenarios a kit of tests and ask testers to develop it according to the analyst wishes e.g. about UI
 * discern processes‘ steps and care about their correctness(can be represented in activity diagram)
-* devise/invent processes‘ abstractions(put database entities to ER diagram and code classes to a list)
+* describe(or finish the description) processes specifications with functions/their input/output data(API methods)
+* devise/invent processes‘ abstractions(put database entities to ER diagram and code classes to a list), apply data/design patterns on-demand
 * create state machine diagram for abstractions with complex state change or to see how changes states during abstractions interactions
-* connect processes and their abstractions to understand their interactions in details(maybe used sequence or communication diagram)
+* connect processes and their abstractions to understand their interactions in details(maybe used sequence or communication diagram); apply design(incl. communication, security, etc.) patterns to create reusable and flexible connections 
 * put abstractions and processes to a class diagram
+* evaluate classes quality according to 5 modularity criteria of Myer
 * describe roles, rights of the classes and their users, investigate security limitations; add info to class diagram on-demand
 * describe unit and integration tests in a textual form
 * generate from the class diagram a code skeleton
-* 
+* take API description, skeleton, textual test descriptions and implement it
+* test it
+* deploy it to (a) client(s)
 
-
-
-
-
+# Conclusions
