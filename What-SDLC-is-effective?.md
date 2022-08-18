@@ -12,11 +12,11 @@ It will be described in high(namely macro process) and low(namely micro process)
 # Macro process
 It consists of waterfall and spiral lifecycle best traits:
 _(first two phases is a part of waterfall)_
-1. Preliminary analysis.
+1. Preliminary analysis
 During this phase we collect requirements, investigate domain theory, consult with domain experts about their future system utilization, analyze marketplace to provide innovative system variations.
 The aim is to comprehend system, find out its aims, aims‘ objections, system boundaries and agree on them with stakeholders.
 
-2. Designing.
+2. Designing
 So now we have knowledge about domain, some technology ideas and clients wishes.
 Based on it can be designed high-level architecture.
 If to be more precise, based on gathered domain knowledge it is possible to describe system sub-components(parts) in textual form and UML diagrams.
@@ -27,17 +27,17 @@ The aim is to choose, define and agree on high-level architecture that will be a
 Also important to consider system sub-components compatibility and efficiency(look at hardware resources, processor time and space possibly occupied by each sub-component, bandwidth used in communication devices).
 
 # Micro process
-3. Development of sub-components phase.
+3. Development of sub-components phase
 It consists of spiral and ADDR micro services Higginbotham lifecycles, Agile/Plan-driven principles.
 The aim is to create defined previously sub-component(sometimes with related sub-components).
 ## Phases descriptions.
-### Analysis stage:
+### Analysis stage
 * investigate sub-component domain with an analyst and domain experts
 * describe processes in use-case scenarios(care about system robustness)
 * if possible, then describe API methods
 * discern processes‘ steps and care about their correctness(can be represented in activity diagram)
 * describe from scenarios a kit of tests and ask testers to develop it according to the analyst wishes e.g. about UI
-### Design stage:
+### Design stage
 * describe(or finish the description) processes specifications with functions/their input/output data(API methods)
 * devise/invent processes‘ abstractions(put database entities to ER diagram and code classes to a list), apply data/design patterns on-demand
 * create state machine diagram for abstractions with complex state change or to see how changes states during abstractions interactions
@@ -47,12 +47,15 @@ The aim is to create defined previously sub-component(sometimes with related sub
 * describe roles, rights of the classes and their users, investigate security limitations; add info to class diagram on-demand
 * describe unit and integration tests in a textual form
 * generate from the class diagram a code skeleton
-### Implementation stage:
+### Implementation stage
 * take API description, skeleton, textual tests and using them implement code with the most effective constructions, make investigations to adopt them if it is needed, set up technologies using prototype experience
 * test an increment(implemented code)
-### Deployment stage:
+### Deployment stage
 * deploy increment to (a) client(s)
 `During analysis and design stages we consult a lot with clients, domain experts and continuously check market trends to produce an effective system`
+### Post-analysis
+* think about clients reaction to the increment(future possible preferences)
+* think about team efficiency(what to improve in SDLC)
 
 # Conclusions
 Here is described a variation of possible SDLC. It is important to remember that almost any client and any project are unique with their experience, viewpoints and wishes. There is no silver bullet as Ideal SDLC. Therefore I used to adopt and mix the best practices on-demand by a situation.
