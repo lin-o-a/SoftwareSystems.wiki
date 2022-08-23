@@ -4,7 +4,7 @@ Github articles:
 1. About SDLC
 https://github.com/lin-o-a/SoftwareSystems/wiki/What-SDLC-is-effective%3F
 
-2. About balanced architecture - miniservices(monolith and microservices)
+2. About balanced architecture - miniservices(monolith mixed with microservices)
 https://github.com/lin-o-a/SoftwareSystems/wiki/Miniservice(Cell-based)-architecture
 
 3. Property Management project example 
