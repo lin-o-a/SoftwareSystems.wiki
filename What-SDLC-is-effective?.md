@@ -28,7 +28,7 @@ Also important to consider system sub-components compatibility and efficiency(lo
 
 # Micro process
 3. Development of sub-components phase
-It consists of spiral and ADDR micro services Higginbotham lifecycles, Agile/Plan-driven principles.
+It consists of spiral and ADDR (micro services Higginbotham) lifecycles, Agile/Plan-driven principles.
 The aim is to create defined previously sub-component(sometimes with related sub-components).
 ## Phases descriptions
 ### Analysis stage
