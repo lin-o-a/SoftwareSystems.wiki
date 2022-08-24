@@ -1,7 +1,7 @@
 # How am I doing software products?
 
 ## Miniservices 
-Earlier I worked in the monolithic paradigm, then SOA microservices, but come to SOA miniservices - that is a balanced approach to architecture - the mix of both.
+Earlier I worked in the monolithic paradigm, then SOA microservices, and then came to SOA miniservices - that is a balanced approach to architecture - the mix of both.
 
 Miniservice system looks like this:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/miniservices.png"/>
