@@ -87,7 +87,7 @@ Microservice system looks like this:
 
 ### Conclusions about the microservice approach
 * Cons: in hard to comprehend and manage the same as monolithic. Has too low coupling instead balanced and the same with cohesion - it is low instead to be balanced.
-* Pros: faster to deploy and share the microservices with clients; faster to create logically and physically separated services that in some situations are easier to change without consequences for other(related) services.
+* Pros: faster to deploy and share the microservices with clients; faster to create logically and physically separated services that in some situations are easier to change without severe consequences for other(related) services.
 
 ## Miniservices reasoning
 Miniservice architecture unite the best traits of monolithic and microservices architecture styles/techniques, and helps to implement a balanced solution. Such solution is easy to understand, faster to modify/remove components, fast to deploy, integrate systems made on different technologies.
