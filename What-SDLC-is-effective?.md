@@ -26,7 +26,7 @@ The aim is to choose, define and agree on high-level architecture that will be a
 Also important to consider system sub-components compatibility and efficiency(look at hardware resources, processor time and space possibly occupied by each sub-component, bandwidth used in communication devices).
 
 # Micro process
-3. Development of sub-components phase
+3. Development of sub-components phase.
 It consists of spiral and ADDR (micro services Higginbotham) lifecycles, Agile/Plan-driven principles.
 The aim is to describe/implement/test/deploy the sub-components(sometimes with related sub-components).
 ## Phases descriptions
