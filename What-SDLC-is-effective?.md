@@ -46,7 +46,7 @@ The aim is to describe/implement/test/deploy the sub-components(sometimes with r
 * describe roles, rights of the classes and their users, investigate security limitations; add info to class diagram on-demand
 * describe unit and integration tests in a textual form
 * generate from the class diagram a code skeleton
-### Implementation stage
+### Implementation
 * take API description, skeleton, textual tests and using them implement code with the most effective constructions, make investigations to adopt them if it is needed, set up technologies using prototype experience
 * test an increment(implemented code)
 ### Deployment
