@@ -47,8 +47,8 @@ API Gateway to provide e.g. protection from SQL injections.
 Monolithic system looks like this one:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/monolithic.png"/>
 
-**Conclusions about the monolithic approach**
-<p>Best system is a balanced solution with using:</p>
+### Conclusions about the monolithic approach
+Best system is a balanced solution with using:
 * techniques applied usually to build a high-quality monolith(DDD, RDD, low coupling and high cohesion, inheritance adopted according to DDD, polymorphism, etc.)
 * SOA to a whole system division
 * appropriate communication way(File Transfer, messaging, etc.) depending on aims/teams organization
@@ -85,11 +85,11 @@ This architecture is a diametrically opposite to monolithic, therefore we can ta
 Microservice system looks like this:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/microservices.png"/>
 
-**Conclusions about the microservice approach**
+### Conclusions about the microservice approach
 * Cons: in hard to comprehend and manage the same as monolithic. Has too low coupling instead balanced and the same with cohesion - it is low instead to be balanced.
 * Pros: easily to deploy and share with microservice clients.
 
-**Miniservices reasoning**
+## Miniservices reasoning
 Miniservice architecture unite the best traits of monolithic and microservices architecture styles/techniques, and helps to implement a balanced solution. Such solution is easy to understand, faster to modify/remove components, fast to deploy, integrate systems made on different technologies.
 * It gives an ability to hold stable intermediate form of the system to comprehend its structure and describe to the next teams who wants to finish the software system we do.
 * Miniservice consists of microservices i.e. miniservice is like a proxy class(look at “Object-oriented analysis and design” Grady Booch) that coordinate communication of some passive objects(microservices). This is a SOA architecture that increases a system's transactions reliability.
