@@ -30,13 +30,13 @@ Also important to consider system sub-components compatibility and efficiency(lo
 It consists of spiral and ADDR (micro services Higginbotham) lifecycles, Agile/Plan-driven principles.
 The aim is to describe/implement/test/deploy the sub-components(sometimes with related sub-components).
 ## Phases descriptions
-### Analysis stage
+### Analysis
 * investigate sub-component domain with an analyst and domain experts
 * describe processes in use-case scenarios(care about system robustness)
 * if possible, then describe API methods
 * discern processes‘ steps and care about their correctness(can be represented in activity diagram)
 * describe from scenarios a kit of tests and ask testers to develop it according to the analyst wishes e.g. about UI
-### Design stage
+### Design
 * describe(or finish the description) processes specifications with functions/their input/output data(API methods)
 * devise/invent processes‘ abstractions(put database entities to ER diagram and code classes to a list), apply data/design patterns on-demand
 * create state machine diagram for abstractions with complex state change or to see how changes states during abstractions interactions
@@ -49,10 +49,10 @@ The aim is to describe/implement/test/deploy the sub-components(sometimes with r
 ### Implementation stage
 * take API description, skeleton, textual tests and using them implement code with the most effective constructions, make investigations to adopt them if it is needed, set up technologies using prototype experience
 * test an increment(implemented code)
-### Deployment stage
+### Deployment
 * deploy increment to (a) client(s)
 `During analysis and design stages we consult a lot with clients, domain experts and continuously check market trends to produce an effective system`
-### Post-analysis stage
+### Post-analysis
 * think about clients reaction to the increment(future possible preferences)
 * think about team efficiency(what to improve in SDLC if it is needed)
 
