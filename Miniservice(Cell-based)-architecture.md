@@ -94,6 +94,6 @@ Miniservice architecture unite the best traits of monolithic and microservices a
 * It gives an ability to hold stable intermediate form of the system to comprehend its structure and describe to the next teams who wants to finish the software system we do.
 * Miniservice consists of microservices i.e. miniservice is like a proxy class(look at “Object-oriented analysis and design” Grady Booch) that coordinate communication of some passive objects(microservices). This is a SOA architecture that increases a system's transactions reliability.
 * We can hold the relative primitives size of microservice and miniservice to cope with domain complexity - we decide what size it has considering responsibility and its sub-responsibilities.
-* Microservices (to exchange data in their miniservice) use reliable messaging via the REST protocol.
+* Microservices (to exchange data in their miniservice) use reliable synchronous data exchange using RPC and  the REST protocol.
 * Each miniservice or microservie can be made by trusty design/integration/etc. patterns.
 * Easier to deploy and host
