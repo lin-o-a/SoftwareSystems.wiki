@@ -15,9 +15,9 @@ A shared database that is an anti-pattern for microservices is a GOOD pattern fo
 API Gateway to provide e.g. protection from SQL injections.
 
 ## Monolithic architecture:
-Clarification: it is a type of architecture which helps to design/implement independent self-contain systems.
-What’s the problem with it? Chaotic complexity that drastically decreases code readability, modifiability, and reliability.
-What’s the causes of chaotic complexity and how to prevent its appearance(or how to reengineer)?
+<p>Clarification: it is a type of architecture which helps to design/implement independent self-contain systems.</p>
+<p>What’s the problem with it? Chaotic complexity that drastically decreases code readability, modifiability, and reliability.
+What’s the causes of chaotic complexity and how to prevent its appearance(or how to reengineer)?</p>
 <table>
   <tr>
     <th>Cause</th>
