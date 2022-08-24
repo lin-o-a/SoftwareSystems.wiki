@@ -48,7 +48,7 @@ Monolithic system looks like this one:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/monolithic.png"/>
 
 **Conclusions about the monolithic approach**
-Best system is a balanced solution with using: 
+<p>Best system is a balanced solution with using:</p>
 * techniques applied usually to build a high-quality monolith(DDD, RDD, low coupling and high cohesion, inheritance adopted according to DDD, polymorphism, etc.)
 * SOA to a whole system division
 * appropriate communication way(File Transfer, messaging, etc.) depending on aims/teams organization
