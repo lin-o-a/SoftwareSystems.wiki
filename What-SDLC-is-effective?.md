@@ -12,24 +12,23 @@ It will be described in high(namely macro process) and low(namely micro process)
 # Macro process
 It consists of waterfall and spiral lifecycles best traits
 _(first two phases is a part of waterfall)_:
-1. Preliminary analysis
+1. Preliminary analysis.
 During this phase we collect requirements, investigate domain theory, consult with domain experts about their future system utilization, analyze marketplace to provide innovative system variations.
 The aim is to comprehend system, find out its aims, aims‘ objections, system boundaries and agree on them with stakeholders.
 
-2. Designing
+2. Designing.
 So now we have knowledge about domain, some technology ideas and clients wishes.
 Based on it can be designed high-level architecture.
 If to be more precise, based on gathered domain knowledge it is possible to describe system sub-components(parts) in textual form and UML diagrams.
-Also can be defined database model. Then earlier
-Based on marketplace analysis for each sub-component can be chosen the most flexible architecture style that will make changes to the system faster with less efforts.
-Based on domain experts thoughts we define software that covers real users wishes, rather abstract claims.
+Also can be defined database model. Based on marketplace analysis for each sub-component can be chosen the most flexible architecture style that will make changes to the system faster with less efforts.
+Based on domain experts thoughts we define software that covers real user wishes, rather abstract claims.
 The aim is to choose, define and agree on high-level architecture that will be as fast as possible developed/evolved with small efforts.
 Also important to consider system sub-components compatibility and efficiency(look at hardware resources, processor time and space possibly occupied by each sub-component, bandwidth used in communication devices).
 
 # Micro process
 3. Development of sub-components phase
 It consists of spiral and ADDR (micro services Higginbotham) lifecycles, Agile/Plan-driven principles.
-The aim is to create defined previously sub-component(sometimes with related sub-components).
+The aim is to describe/implement/test/deploy the sub-components(sometimes with related sub-components).
 ## Phases descriptions
 ### Analysis stage
 * investigate sub-component domain with an analyst and domain experts
