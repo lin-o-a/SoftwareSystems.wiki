@@ -27,7 +27,7 @@ API Gateway to provide e.g. protection from SQL injections.
     <td>To use DDD, describe natural hierarchy of processes, entities and according to this hierarchy divide system on components, components on classes, and classes on definite code constructions that describe a class state and functions</td>
   </tr>
   <tr>
-    <td>Components and classes has a high logical and physical coupling, therefore changes to one component/class imply changes to the other(i.e. code has rigidity, fragility, viscosity design smells). Important, low coupling is a monolithic approach, not a high.</td>
+    <td>Components and classes have a high logical and physical coupling, therefore changes to one component/class imply changes to the other(i.e. code has rigidity, fragility, viscosity design smells). Important, low coupling is a monolithic approach, not a high.</td>
     <td>To remove logical coupling we apply DDD, polymorphism, interfaces, etc. To remove physical - SOA(miniservice/microservice architecture) that establish division of a system on physical services</td>
   </tr>
   <tr>
