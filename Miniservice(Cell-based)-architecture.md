@@ -11,7 +11,7 @@ Miniservice system looks like this:
 The absence of the zero-trust principle in miniservices helps to support a “stable intermediate form” of the microservices and develop them naturally, substitute/remove microservices on-demand and deploy to a customer as a whole unit of functionality, rather than scattered sometimes unrelated pieces of a process.
 * The hierarchy of microservices and miniservices is comprehended faster because of clear and natural relationships.
 A shared database that is an anti-pattern for microservices is a GOOD pattern for miniservice because helps to implement a holistic unit of functionality that can be used effectively as an independent(self-contained) service. Such independent service covers the whole customer requirement or its rational(considering domain) part that can be connected with other self-contained services to provide developers with a comprehensive WebAPI without redundant management of incomprehensible microservices.
-* The event Sourcing pattern of microservices helps to exchange miniservices states without direct cooperation thus without high coupling.
+* The Event Sourcing pattern of microservices helps to exchange miniservices states without direct cooperation thus without high coupling.
 API Gateway to provide e.g. protection from SQL injections.
 
 ## Monolithic architecture:
