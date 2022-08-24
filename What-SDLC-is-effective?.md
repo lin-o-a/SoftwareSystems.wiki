@@ -1,9 +1,9 @@
 # Introduction
 For about 10 years I investigate of how to build high-quality systems and to hold my team(s) in stressless state and save from hard deadlines or expensive mistakes.
 
-With time the vision of such successful development process has been created after analysis of dozens articles and books about huge catastrophes (e.g. NASA lander explosion or airline software crash) and best long-live reliable systems XEROX or IBM systems; thinking about own experience regarding big/small system creation and teams/partners collaboration.
+With time the vision of such successful development process has emerged after analysis of dozens articles and books about huge catastrophes (e.g. NASA lander explosion or airline software crash) and best long-live reliable systems XEROX or IBM systems; thinking about own experience regarding big/small system creation and teams/partners collaboration.
 
-This development process is flexible and usually set up according to a system peculiarities, because almost every system is unique and should be treated with care to be useful.
+This development process is flexible and usually set up according to a system peculiarities, because almost every system is unique and should be treated with care to be useful for the customers.
 
 The process contains a mix of Evolutional(established by R. Riordan from Microsoft Corporation 1999) and micro services ADDR lifecycles, some Agile, Plan-Driven and SOA(incl. micro services) concepts.
 
