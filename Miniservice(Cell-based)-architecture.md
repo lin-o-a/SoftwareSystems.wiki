@@ -35,7 +35,7 @@ API Gateway to provide e.g. protection from SQL injections.
     <td>Usually monolithic systems use CORBA/DCOM. These technologies are great but for teams that communicate a lot. If teams are located far away from each other and has a weak communication, then we can apply SOA and RPC, messaging technology(MOM) between its services</td>
   </tr>
   <tr>
-    <td>Systems/its components should be written in the same platform/language/etc. Thus to connect with other systems there is a need to find one coded using the same tech stack.</td>
+    <td>Systems/their components should be written in the same platform/language/etc. Thus to connect with other systems there is a need to find one that is coded using the same tech stack.</td>
     <td>Again, by applying to monolithic system SOA, RPC/messaging we are able to connect(integrate one system with another) systems/components coded using different technologies(platforms, OS, languages, etc.)</td>
   </tr>
   <tr>
