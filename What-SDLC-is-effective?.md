@@ -1,17 +1,18 @@
 # Introduction
 For about 10 years I investigate of how to build high-quality systems and to hold my team(s) in stressless state and save from hard deadlines or expensive mistakes.
 
-With time the vision of such successful development process has emerged after analysis of dozens articles and books about huge catastrophes (e.g. NASA lander explosion or airline software crash) and best long-live reliable systems XEROX or IBM systems; thinking about own experience regarding big/small system creation and teams/partners collaboration.
+With time the vision of such successful development process has emerged after analysis of dozens articles, books about huge catastrophes (e.g. NASA lander explosion or airline software crash) and best long-live reliable XEROX or IBM systems; thinking about own experience regarding big enterprise/small systems creation and regularities of teams/partners collaboration.
 
 This development process is flexible and usually set up according to a system peculiarities, because almost every system is unique and should be treated with care to be useful for the customers.
 
 The process contains a mix of Evolutional(established by R. Riordan from Microsoft Corporation 1999) and micro services ADDR lifecycles, some Agile, Plan-Driven and SOA(incl. micro services) concepts.
 
-It will be described in high(namely macro process) and low(namely micro process) level of details similar to Grady Booch (but content of levels will be distinct).
+Let’s describe it in high(namely macro process) and low(namely micro process) levels of details (similar to Grady Booch but content of levels will be distinct).
 
-# Macro process
 It consists of waterfall and spiral lifecycles best traits
 _(first two phases is a part of waterfall)_:
+
+# Macro process
 1. Preliminary analysis.
 During this phase we collect requirements, investigate domain theory, consult with domain experts about their future system utilization, analyze marketplace to provide innovative system variations.
 The aim is to comprehend system, find out its aims, aims‘ objections, system boundaries and agree on them with stakeholders.
