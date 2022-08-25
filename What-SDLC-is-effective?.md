@@ -10,9 +10,10 @@ The process contains a mix of Evolutional(established by R. Riordan from Microso
 Let’s describe it in high(namely macro process) and low(namely micro process) levels of details (similar to Grady Booch but content of levels will be distinct).
 
 It consists of waterfall and spiral lifecycles best traits
-_(first two phases is a part of waterfall)_:
 
 # Macro process
+_(first two phases is a part of waterfall)_:
+
 1. Preliminary analysis.
 During this phase we collect requirements, investigate domain theory, consult with domain experts about their future system utilization, analyze marketplace to provide innovative system variations.
 The aim is to comprehend system, find out its aims, aims‘ objections, system boundaries and agree on them with stakeholders.
