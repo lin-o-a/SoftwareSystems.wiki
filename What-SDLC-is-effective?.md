@@ -7,7 +7,7 @@ This <u>development process</u> is flexible and usually set up according to a sy
 
 The <u>process</u> contains a mix of Evolutional(established by R. Riordan from Microsoft Corporation 1999) and micro services ADDR lifecycles, some Agile, Plan-Driven and SOA(incl. micro services) concepts. It consists of waterfall and spiral lifecycles best traits.
 
-Let’s describe it in high(namely macro process) and low(namely micro process) levels of details (similar to Grady Booch but content of levels will be distinct).
+Let’s describe <u>it</u> in high(namely macro process) and low(namely micro process) levels of details (similar to Grady Booch but content of levels will be distinct).
 
 # Macro process
 _(first two phases is a part of waterfall)_:
