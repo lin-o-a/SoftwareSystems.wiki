@@ -18,7 +18,7 @@ The aim is to comprehend system, find out its aims, aims‘ objections, system b
 
 2. Designing.
 So now we have knowledge about domain, some technology ideas and clients wishes.
-Based on it can be designed high-level architecture.
+<u>Based on it</u> can be designed high-level architecture.
 If to be more precise, based on gathered domain knowledge it is possible to describe system sub-components(parts) in textual form and UML diagrams.
 Also can be defined database model. Based on marketplace analysis for each sub-component can be chosen the most flexible heterogeneous architecture style that enables to make changes to the system faster with less efforts.
 Based on domain experts thoughts we define software that covers real user wishes, rather abstract claims.
