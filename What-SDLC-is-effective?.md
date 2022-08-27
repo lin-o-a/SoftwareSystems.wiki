@@ -29,7 +29,7 @@ Also important to consider system sub-components compatibility and efficiency(lo
 3. Development of sub-components phase.
 It consists of spiral and ADDR (micro services Higginbotham) lifecycles, Agile/Plan-driven principles.
 The aim is to describe/implement/test/deploy the sub-components(sometimes with related sub-components).
-## Description of the Development phase stages
+## Development phase stages
 ### Analysis
 * investigate sub-component domain with an analyst and domain experts
 * describe processes in use-case scenarios(care about system robustness)
