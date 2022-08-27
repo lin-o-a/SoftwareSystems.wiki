@@ -3,7 +3,7 @@ For about 10 years I investigate of how to build high-quality systems, to hold m
 
 With time the vision of such successful development process has emerged after analysis of dozens articles, books about huge catastrophes (e.g. NASA lander explosion or airline software crash) and best long-live reliable XEROX or IBM systems; thinking about own experience regarding big enterprise/small systems creation and regularities of teams/partners collaboration.
 
-This development process is flexible and usually set up according to a system peculiarities, because almost every system is unique and should be treated with care to be useful for the customers.
+This development process is flexible and usually set up according to a system peculiarities, because almost every system is unique and should be treated/created with the care to be useful for the customers.
 
 The process contains a mix of Evolutional(established by R. Riordan from Microsoft Corporation 1999) and micro services ADDR lifecycles, some Agile, Plan-Driven and SOA(incl. micro services) concepts. It consists of waterfall and spiral lifecycles best traits.
 
