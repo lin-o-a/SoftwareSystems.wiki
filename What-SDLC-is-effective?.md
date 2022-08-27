@@ -12,11 +12,11 @@ Let’s describe <u>it</u> in high(namely macro process) and low(namely micro pr
 # Macro process
 _(first two phases is a part of waterfall)_:
 
-1. Preliminary analysis.
+1. Preliminary analysis phase.
 During this phase we collect requirements, investigate domain theory, consult with domain experts about their future system utilization, analyze marketplace to provide innovative system variations.
 The aim is to comprehend system, find out its aims, aims‘ objections, system boundaries and agree on them with stakeholders.
 
-2. Designing.
+2. Designing phase.
 So now we have knowledge about domain, some technology ideas and clients wishes.
 Based on it all can be designed high-level architecture.
 If to be more precise, <u>based on gathered domain knowledge</u> it is possible to describe system sub-components(parts) in textual form and UML diagrams.
