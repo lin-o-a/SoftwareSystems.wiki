@@ -8,7 +8,7 @@ https://github.com/lin-o-a/SoftwareSystems/wiki/What-SDLC-is-effective%3F
 https://github.com/lin-o-a/SoftwareSystems/wiki/Miniservice(Cell-based)-architecture
 
 3. Property Management project example 
-https://github.com/lin-o-a/REM-architectureSolution/wiki/Real-Estate-Management-system-(REM)
+https://github.com/lin-o-a/SoftwareSystems/wiki/Property-management-architecture-solution
 
 Published articles:
 1. O. Linevych. “Architectural design solution of a client-side in the enterprise-strength system to interact with SOAP web-services”. POLISH JOURNAL OF SCIENCE, 2019. 
