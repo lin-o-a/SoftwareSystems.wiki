@@ -24,9 +24,9 @@ https://ojs.ukrlogos.in.ua/index.php/scientia/article/view/13526
 5. O. Linevych. "Efficient video analysis framework". "Priority directions of science and technology development”, 2021, indexed by Google Scholar
 https://sci-conf.com.ua/wp-content/uploads/2021/06/PRIORITY-DIRECTIONS-OF-SCIENCE-AND-TECHNOLOGY-DEVELOPMENT-13-15.06.21.pdf
 
-6. O. Linevych. The main issue to achieve success in artificial intelligence systems. Publishing house “ACCENT”; city Sofia, Bulgaria; 2020; indexed by Google Scholar.
+6. O. Linevych. The main issue to achieving success in artificial intelligence systems. Publishing house “ACCENT”; city Sofia, Bulgaria; 2020; indexed by Google Scholar.
 https://sci-conf.com.ua/wp-content/uploads/2020/05/TOPICAL-ISSUES-OF-THE-DEVELOPMENT-OF-MODERN-SCIENCE_6-8.05.20.pdf
 
 7. O. Linevych. "Image recognition algorithms in video systems". "InterConf Scientific publishing center; Great Britain; indexed by Google Scholar.
 
-8. O. Linevych, T. Lichouzova "Search engines for video". Science journal «Системні технології», September(2021), “B” category.
+8. O. Linevych, T. Likchouzova "Search engines for video". Science journal «Системні технології», September(2021), “B” category.
