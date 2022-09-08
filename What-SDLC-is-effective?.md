@@ -46,12 +46,14 @@ The aim is to analyze and describe/design/implement/test/deploy the sub-componen
 * describe roles, rights of the classes and their users, investigate security limitations; add info to class diagram on-demand
 * describe unit and integration tests in a textual form
 * generate from the class diagram a code skeleton
+
+`During analysis and design stages we consult a lot with clients, domain experts and continuously check market trends to produce an effective system`
+
 ### Implementation
 * take API description, skeleton, textual tests and using them implement code with the most effective constructions, make investigations to adopt them if it is needed, set up technologies using prototype experience
 * test an increment(implemented code)
 ### Deployment
 * deploy increment to (a) client(s)
-`During analysis and design stages we consult a lot with clients, domain experts and continuously check market trends to produce an effective system`
 ### Post-analysis
 * think about clients reaction to the increment(future possible preferences)
 * think about team efficiency(what to improve in SDLC if it is needed)
