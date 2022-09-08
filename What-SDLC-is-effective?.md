@@ -1,5 +1,5 @@
 # Introduction
-For about 10 years I investigate of how to build high-quality systems, to hold my team(s) in stressless state and to save from hard deadlines/expensive mistakes.
+For about 10 years I investigate how to build high-quality systems, to hold my team(s) in stressless state and to save from hard deadlines/expensive mistakes.
 
 With time the vision of such successful <u>development process</u> has emerged after analysis of dozens articles, books about huge catastrophes (e.g. NASA lander explosion or airline software crash) and best long-live reliable XEROX or IBM systems; thinking about own experience regarding big enterprise/small systems creation and regularities of teams/partners collaboration.
 
