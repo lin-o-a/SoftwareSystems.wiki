@@ -35,7 +35,7 @@ The aim is to analyze and describe/design/implement/test/deploy the sub-componen
 * describe processes in use-case scenarios(care about system robustness)
 * if possible, then describe API methods
 * discern processes‘ steps and care about their correctness(can be represented in activity diagram)
-* describe from scenarios a kit of tests and ask testers to develop it according to the analyst wishes e.g. about UI
+* describe using scenarios a kit of tests and ask testers to develop it according to the PO/analyst wishes e.g. about UI
 ### Design
 * describe(or finish the description) processes specifications with functions/their input/output data(API methods)
 * devise/invent processes‘ abstractions(put database entities to ER diagram and code classes to a list), apply data/design patterns on-demand
