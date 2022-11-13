@@ -1,7 +1,7 @@
 <p>It is an example of Web API design process that is usual for me</p>
 
 # Use-case
-to account for the building(s) repair/modernization acts
+<p>to account for the building(s) repair/modernization acts</p>
 
 ## Use-case description
 Get from the PO:
@@ -51,7 +51,7 @@ Detailed and structured use-case description
 </table>
 
 # Use-case research
-Find more information to check the scenario sufficiency, and add insufficient information.
+<p>Find more information to check the scenario sufficiency, and add insufficient information.</p>
 <p>Do it by surveying our clients, analyst, and analysis of reliable domain sources:</p>
 <details><summary>&#128142;Click to show/hide research</summary>
 <table>
@@ -123,8 +123,8 @@ Find more information to check the scenario sufficiency, and add insufficient in
 </table>
 
 # Activity details
-Activity, state, communication, modify ER, deployment, object lifetime for dependency injection diagrams on-demand.
-Decide on which tiers to distribute the system.
+<p>Activity, state, communication, modify ER, deployment, object lifetime for dependency injection diagrams on-demand.
+Decide on which tiers to distribute the system.</p>
 
 # Web API description
 <table>
@@ -198,48 +198,49 @@ Important: as SOAP service is called as a local function, thus there is a depend
 </table>
 
 # API documentation
-WSDL for SOAP, OpenAPI(Swagger)
+<p>WSDL for SOAP, OpenAPI(Swagger)</p>
 
 # Web API Service settings
 ## Cache
-in-memory(IIS), distributed(Redis database cache)
+<p>in-memory(IIS), distributed(Redis database cache)</p>
 
 ## Load balancing strategy
-On Azure? RabbitMQ?
-Choose strategy: "least connections" to find a server with at least a number of active connections, "Weighted least connections" to consider a server capacity, and "URL hash" to serve content unique per server(prevent cache duplication).
+<p>On Azure? RabbitMQ?
+Choose strategy: "least connections" to find a server with at least a number of active connections, "Weighted least connections" to consider a server capacity, and "URL hash" to serve content unique per server(prevent cache duplication).</p>
 
 ## Monitoring systems
-Choose monitoring systems to get errors (from active services) on the server(Raygun, Sentry), and a logging system to write down a service unusual activity.
+<p>Choose monitoring systems to get errors (from active services) on the server(Raygun, Sentry), and a logging system to write down a service unusual activity.</p>
+
 ## Communication details
-LAN? WAN? What is the distance to communicate?
+<p>LAN? WAN? What is the distance to communicate?</p>
 
 ## Authorization
-Identify rights on resources, and capabilities, and make a matrix of rights.
-The rights matrix can be for resources, processes, UI elements, etc.
+<p>Identify rights on resources, and capabilities, and make a matrix of rights.
+The rights matrix can be for resources, processes, UI elements, etc.</p>
 
 # Web API designing
-SOAP interface code
-`[ServiceContract]
-    public interface IMaintenanceService
-    {
-        [OperationContract]
-        Act GetAct(Guid id);
-        [OperationContract]
-        Guid CreateAct(Act act, Guid buildingId);
-    }`
+`    //SOAP interface code`
+    `[ServiceContract]`
+    `public interface IMaintenanceService`
+    `{`
+        `[OperationContract]`
+        `Act GetAct(Guid id);`
+        `[OperationContract]`
+        `Guid CreateAct(Act act, Guid buildingId);`
+    `}`
 
-REST interface code
-`[ServiceContract]
-    public interface IMaintenanceService
-    {
-        [WebGet(UriTemplate = "act/{actID}")] 
-        [OperationContract]
-        Act GetAct(string id);
+    `//REST interface code`
+    `[ServiceContract]`
+    `public interface IMaintenanceService`
+    `{`
+        `[WebGet(UriTemplate = "act/{actID}")] `
+        `[OperationContract]`
+        `Act GetAct(string id);`
      
-        [WebInvoke(Method = "POST", UriTemplate = "act")]
-        [OperationContract]
-        Guid CreateAct(Act act, string buildingId);
-    }`
+        `[WebInvoke(Method = "POST", UriTemplate = "act")]`
+        `[OperationContract]`
+        `Guid CreateAct(Act act, string buildingId);`
+    `}`
 
 <p>Miniservice Steps</p>
 1. Create act
