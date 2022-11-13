@@ -30,13 +30,7 @@ Describe the scenario, business rules, and tests
          <li>Manager adds a comment about an issue</li>
          <li>Manager saves described issue</li>
       </ol></td>
-    <td>
-      <ol>
-         <li>Given open IssueCreation page</li>
-         <li>When Manager enter Name according to BR1, Description(BR2), Deadline(BR3), attach document(s)(BR4)</li>
-         <li>And Manager click Save button</li>
-         <li>Then Manager should see message {SuccessullIssueCreation}</li>
-      </ol></td>
+    
   </tr>
   <tr>
     <td>Extension point: User didn`t write name or description, thus fields are empty</td>
@@ -74,6 +68,8 @@ Describe the scenario, business rules, and tests
 </table>
 
 Describe process steps:
+Gather domain information
+
 (activity diagram, state diagrams on-demand)
 EXAMPLE textual
 
