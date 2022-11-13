@@ -1,3 +1,5 @@
+<p>It is an example of Web API design process that is usual for me</p>
+
 # Use-case
 to account for the building(s) repair/modernization acts
 
@@ -51,6 +53,7 @@ Detailed and structured use-case description
 # Use-case research
 Find more information to check the scenario sufficiency, and add insufficient information.
 <p>Do it by surveying our clients, analyst, and analysis of reliable domain sources:</p>
+<details><summary>&#128142;Click to show/hide research</summary>
 <table>
   <tr>
    <th>№</th>
@@ -88,31 +91,22 @@ Find more information to check the scenario sufficiency, and add insufficient in
    <td>There is a need to document an &#x1F538; agreement about repair(what, who, for what cost and in what currency, when...)</td>
   </tr>
 </table>
+</details>
 
 # Entities
-<p>Find entities by looking through the research. Some nouns are entities (marked by &#x1F538; symbol)</p>
-<p>Use a currency data model pattern for future currency data management.</p>
-IMAGE
+<p>Find resources by looking through the research. Some nouns are entities (marked by &#x1F538; symbol)</p>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png"/>
 
-# Processes
-<p>Find actions made upon the entities by looking through the research</p>
-1. to describe an act
-2. to add tasks
-3. to find an implementor(i.e. utility service)
-4. to document communication acts, document repair progress, etc.
-5. to save communication results(incl. repair agreement)
-6. to document repair progress
-
-# Entities with processes
-<p>Connect entities and processes made upon them</p>
+# Digital capabilities
 <table>
   <tr>
-    <th>Entity</th>
-    <th>Processes</th>
-    <th>Detailed Summary</th>
+    <th>Capability</th>
+    <th>Activity</th>
+    <th>Activity Step</th>
+    <th>Participant(s)</th>
+    <th>Description</th>
   </tr>
   <tr>
-    <td>Act</td>
     <td>(1) describe an act; (2) to add act tasks; (6) to document repair progress</td>
     <td>Control act state/behavior e.g. create/edit/delete act; determine if the act is in process or suspended; get information about its tasks</td>
   </tr>
@@ -128,4 +122,45 @@ IMAGE
   </tr>
 </table>
 
-# Categorize 
+# Activity details
+Ativity, state, communication, modify ER, package diagrams on-demand
+
+# Web API description
+<table>
+ <tr>
+  <th>Operation Name</th>
+  <th>Description</th>
+  <th>Participants</th>
+  <th>Resource(s)</th>
+  <th>Events</th>
+ </tr>
+ <tr>
+  <th>Operation Name</th>
+  <th>Description</th>
+  <th>Participants</th>
+  <th>Resource(s)</th>
+  <th>Events</th>
+ </tr>
+</table>
+ 
+# Resources
+<table>
+ <tr>
+  <th>Property Name</th>
+  <th>Description</th>
+ </tr>
+</table>
+
+# Web API Service settings
+## Cache
+in-memory, distributed
+
+## Load balancing strategy
+## Monitoring systems
+
+# API profile
+<table>
+ <tr>
+
+ </tr>
+</table> 
