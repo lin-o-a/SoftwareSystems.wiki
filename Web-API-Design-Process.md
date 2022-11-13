@@ -278,4 +278,4 @@ The rights matrix can be for resources, processes, UI elements, etc.</p>
 
 ## Describe each microservice in JTBD style for each developer
 <p>Attach to a job task a miniservice or microservice summary, steps, and design patterns.</p>
-_Job story: When I get information about a new act I want to document act details incl. tasks So I can monitor act execution of the tasks by utility services._
+<p><i>Job story: When I get information about a new act I want to document act details incl. tasks So I can monitor act execution of the tasks by utility services.</i></p>
