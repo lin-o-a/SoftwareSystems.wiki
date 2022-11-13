@@ -277,5 +277,5 @@ The rights matrix can be for resources, processes, UI elements, etc.</p>
 * To have an ability easily substitute UI or mock databases can be used hexagonal pattern.
 
 ## Describe each microservice in JTBD style for each developer
-<p>Attach to a job task a miniservice or microservice summary, steps, and design patterns._
-Job story: When I get information about a new act I want to document act details incl. tasks So I can monitor act execution of the tasks by utility services.</p>
+<p>Attach to a job task a miniservice or microservice summary, steps, and design patterns.</p>
+_Job story: When I get information about a new act I want to document act details incl. tasks So I can monitor act execution of the tasks by utility services._
