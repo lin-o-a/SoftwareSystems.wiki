@@ -73,16 +73,6 @@ Describe the scenario, business rules, and tests
   </tr>
 </table>
 
-**_Second, considering UX/UI tests, create unit test description._**
-<p>Description of unit test for sub-process "(1) describes an issue" of process "to repair/modernize something in buildings":</p>
-<ol>
-  <li>Check if issue is not empty object</li>
-  <li>Check if name and description are not empty and have values obeyed to BR1, BR2</li>
-  <li>Check if issue was created by requesting new issue id from a database</li>
-  <li>Check if issue documents were added by requesting each added document id from a database</li>
-</ol>
-
-
 Describe process steps:
 (activity diagram, state diagrams on-demand)
 EXAMPLE textual
