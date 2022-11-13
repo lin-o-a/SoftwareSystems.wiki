@@ -219,14 +219,54 @@ The rights matrix can be for resources, processes, UI elements, etc.
 
 # Web API designing
 SOAP interface code
+`[ServiceContract]
+    public interface IMaintenanceService
+    {
+        [OperationContract]
+        Act GetAct(Guid id);
+        [OperationContract]
+        Guid CreateAct(Act act, Guid buildingId);
+    }`
 
 REST interface code
+`[ServiceContract]
+    public interface IMaintenanceService
+    {
+        [WebGet(UriTemplate = "act/{actID}")] 
+        [OperationContract]
+        Act GetAct(string id);
+     
+        [WebInvoke(Method = "POST", UriTemplate = "act")]
+        [OperationContract]
+        Guid CreateAct(Act act, string buildingId);
+    }`
 
-Function
-Miniservice Steps
-Macroservice Steps
-Architectural style
-Services design patterns
+<p>Miniservice Steps</p>
+1. Create act
+2. Create act tasks
+3. Add task supported documents
+4. Sign supported documents by e-signature
+
+<p>Logical microservices list</p>
+1. Act management service 
+2. Task management service
+3. Document management service
+4. Document signing service
+
+<p>Logical microservices' steps</p>
+1. Act management service: add a name, description, start/end date, etc.
+2. Task management service: add a name, description, start/end date, utility service
+3. Utility management creation: etc. 
+3. Document management service: etc.
+4. Document signing service: etc.
+
+<p>Architectural styles</p>
+* To work with data models can be used onion architecture and DDD.
+* To communicate the services will be built based on event-based architecture
+
+<p>Design patterns</p>
+* For e.g. if all tasks are finished and closed, then act too can be closed too. To notify the facility manager that the act can be closed can be used observer design pattern.
+* To have an ability easily substitute UI or mock databases can be used hexagonal pattern.
 
 Describe each microservice in JTBD style for each developer.
 Attach to a job task a microservice summary, steps, and patterns.
