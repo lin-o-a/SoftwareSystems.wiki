@@ -178,8 +178,8 @@ Important: as SOAP service is called as a local function, thus there is a depend
   <th>The unique name</th>
  </tr>
  <tr>
-  <th>Description</th>
-  <th>The description of the building(s) damage</th>
+  <td>Description</td>
+  <td>The description of the building(s) damage</td>
  </tr>
 </table>
 
