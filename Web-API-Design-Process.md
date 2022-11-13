@@ -249,33 +249,33 @@ The rights matrix can be for resources, processes, UI elements, etc.</p>
         Guid CreateAct(Act act, string buildingId);
     }
 
-<p>Miniservice Steps</p>
+## Miniservice Steps
 1. Create an act
 2. Create act tasks
 3. Add task-supported documents
 4. Sign supported documents by e-signature
 
-<p>Logical microservices list</p>
+## Logical microservices list
 1. Act management service 
 2. Task management service
 3. Document management service
 4. Document signing service
 
-<p>Logical microservices' steps</p>
+## Logical microservices steps
 1. Act management service: add a name, description, start/end date, etc.
 2. Task management service: add a name, description, start/end date, utility service
 3. Utility management creation: etc. 
 4. Document management service: etc.
 5. Document signing service: etc.
 
-<p>Architectural styles</p>
+## Architectural styles
 * To work with data models can be used onion architecture and DDD.
 * To communicate the services will be built based on event-based architecture
 
-<p>Design patterns</p>
+## Design patterns
 * For e.g. if all tasks are finished and closed, then act too can be closed too. To notify the facility manager that the act can be closed can be used observer design pattern.
 * To have an ability easily substitute UI or mock databases can be used hexagonal pattern.
 
-<p>Describe each microservice in JTBD style for each developer.</p>
+## Describe each microservice in JTBD style for each developer
 <p>Attach to a job task a miniservice or microservice summary, steps, and design patterns._
 Job story: When I get information about a new act I want to document act details incl. tasks So I can monitor act execution of the tasks by utility services.</p>
