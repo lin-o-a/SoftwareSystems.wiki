@@ -1,16 +1,16 @@
 Welcome to the SoftwareSystems wiki!
 
 Github articles:
-0. About Web API design process example
+1. About Web API design process example
 https://github.com/lin-o-a/SoftwareSystems/wiki/Web-API-Design-Process
 
-1. About SDLC
+2. About SDLC
 https://github.com/lin-o-a/SoftwareSystems/wiki/What-SDLC-is-effective%3F
 
-2. About balanced architecture - miniservices(monolith mixed with microservices)
+3. About balanced architecture - miniservices(monolith mixed with microservices)
 https://github.com/lin-o-a/SoftwareSystems/wiki/Miniservice(Cell-based)-architecture
 
-3. Property Management project example 
+4. Property Management project example 
 https://github.com/lin-o-a/SoftwareSystems/wiki/Real-Estate-Management-System
 
 Published articles:
