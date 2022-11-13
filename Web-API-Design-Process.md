@@ -157,10 +157,25 @@ in-memory, distributed
 
 ## Load balancing strategy
 ## Monitoring systems
+## Communication details
+Point-to-point, publish-to-point
+## Authorization
 
 # API profile
+<p>For SOAP web service does not consider HTTP method and Safety data</p>
 <table>
  <tr>
-
+  <th>Resource path</th>
+  <th>Operation name</th>
+  <th>HTTP method</th>
+  <th>Safety</th>
+  <th>Request</th>
+  <th>Response</th>
  </tr>
-</table> 
+</table>
+
+# Web API designing
+Function
+Miniservice Steps 
+Macroservice Steps
+Services patterns
