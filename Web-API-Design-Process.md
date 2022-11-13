@@ -42,7 +42,7 @@ Detailed and structured use-case description
   </tr>
   <tr>
     <td>BR3</td>
-    <td>Deadline start date is equal to or later than today. The deadline end date is equal to the start or later date.</td>
+    <td>Deadline start date is equal to or later than today.</td>
   </tr>
   <tr>
     <td>BR4</td>
