@@ -35,11 +35,16 @@ WSDL, OpenAPI(Swagger)
 Create service graph
 Of miniservices and their microservices or just microservices
 GRAPH 2
-Create miniservice algorithm to understand the process
+Create service algorithm to understand the process
 (add details to activity diagram)
 
 Separate between classes(choose patterns) and functions
 
 Create class diagram(comm, seq, state on-demand)
+DIAGRAM
 
-Convert to code(Visual Paradigm)
+Convert each to code(Visual Paradigm)
+CODE
+
+Create JTBDs for each microservice, put a description for each service with code, process description
+JTBD example
