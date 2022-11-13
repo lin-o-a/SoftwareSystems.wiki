@@ -123,7 +123,8 @@ Find more information to check the scenario sufficiency, and add insufficient in
 </table>
 
 # Activity details
-Ativity, state, communication, modify ER, package diagrams on-demand
+Activity, state, communication, modify ER, deployment, object lifetime for dependency injection diagrams on-demand.
+Decide on which tiers to distribute the system.
 
 # Web API description
 <table>
@@ -141,18 +142,23 @@ Ativity, state, communication, modify ER, package diagrams on-demand
   <th>Property and/or Facility manager</th>
   <th>Act</th>
   <th>ActCreated</th>
-  <th>Request params: act, buildingId. Return params: actId. Properties: Unsafe, synchronous</th>
+  <th>synchronous</th>
  </tr>
 </table>
 
 # Choose the communication type
-RPC(e.g. SOAP) or messaging(e.g. REST)
-SOAP is effective for the company's internal needs because it is not complex. 
-From own experience:
+<p>RPC(e.g. SOAP) or messaging(e.g. REST)</p>
+<p>SOAP is effective for the company's internal needs because it is not complex. 
+From my own experience:
 SOAP adds less complexity and is effective for a company's internal needs.
-Important: as SOAP service is called as a local function, thus there is a dependency on SOAP service interface. If some changes are introduced to the SOAP service, then all consumers of the SOAP service should be notified. It is comfortable if SOAP services are made in one company and it is fast to notify consumers, and their needs are known.
+Important: as SOAP service is called as a local function, thus there is a dependency on the SOAP service interface. If some changes are introduced to the SOAP service, then all consumers of the SOAP service should be notified. It is comfortable if SOAP services are made in one company and it is fast to notify consumers, and their needs are known.
+</p>
 
-REST is effective because of the asynchronous messaging ability, but REST more complex in implementation, has limited platform support, and needs proprietary protocols.
+<p>REST is effective because of the asynchronous messaging ability, but REST more complex in implementation, has limited platform support, and needs proprietary protocols.</p>
+
+<p>Internal infrastructure services such as a database binding service or system health report service can be RPC(SOAP). Other - REST.</p>
+
+<p>For SOAP services can be created a project of WCF type. For REST services - ASP.NET Framework Web App. For both at once - WCF.</p>
 
 # Resources
 <p>For REST let's identify the resources
@@ -171,7 +177,7 @@ REST is effective because of the asynchronous messaging ability, but REST more c
 </table>
 
 # API profile
-<p>For SOAP web service does not consider HTTP method and Safety data</p>
+<p>For SOAP web service does not consider Resource path, HTTP method and Safety data</p>
 <table>
  <tr>
   <th>Resource path</th>
@@ -182,12 +188,12 @@ REST is effective because of the asynchronous messaging ability, but REST more c
   <th>Response</th>
  </tr>
  <tr>
-  <th>Resource path</th>
-  <th>Operation name</th>
-  <th>HTTP method</th>
-  <th>Safety</th>
-  <th>Request</th>
-  <th>Response</th>
+  <th>/building</th>
+  <th>CreateAct()</th>
+  <th>Post</th>
+  <th>unsafe</th>
+  <th>act, buildingId</th>
+  <th>actId</th>
  </tr>
 </table>
 
@@ -196,15 +202,20 @@ WSDL for SOAP, OpenAPI(Swagger)
 
 # Web API Service settings
 ## Cache
-in-memory, distributed
+in-memory(IIS), distributed(Redis database cache)
 
 ## Load balancing strategy
+On Azure? RabbitMQ?
+Choose strategy: "least connections" to find a server with at least a number of active connections, "Weighted least connections" to consider a server capacity, and "URL hash" to serve content unique per server(prevent cache duplication).
+
 ## Monitoring systems
-Raygun, Sentry
+Choose monitoring systems to get errors (from active services) on the server(Raygun, Sentry), and a logging system to write down a service unusual activity.
 ## Communication details
-Point-to-point, publish-to-point
+LAN? WAN? What is the distance to communicate?
+
 ## Authorization
-Identify rights on resources, capabilities
+Identify rights on resources, and capabilities, and make a matrix of rights.
+The rights matrix can be for resources, processes, UI elements, etc.
 
 # Web API designing
 SOAP interface code
@@ -212,6 +223,10 @@ SOAP interface code
 REST interface code
 
 Function
-Miniservice Steps 
+Miniservice Steps
 Macroservice Steps
-Services patterns
+Architectural style
+Services design patterns
+
+Describe each microservice in JTBD style for each developer.
+Attach to a job task a microservice summary, steps, and patterns.
