@@ -1,4 +1,4 @@
-<p>It is an example of Web API design process that is usual for me</p>
+<p>It is an example of a Web API design process that is usual for me</p>
 
 # Use-case
 <p>to account for the building(s) repair/modernization acts</p>
@@ -107,20 +107,27 @@ Detailed and structured use-case description
     <th>Description</th>
   </tr>
   <tr>
-    <td>(1) describe an act; (2) to add act tasks; (6) to document repair progress</td>
-    <td>Control act state/behavior e.g. create/edit/delete act; determine if the act is in process or suspended; get information about its tasks</td>
+    <td>Document an act</td>
+    <td>Execute task</td>
+    <td>Add task</td>
+    <td>Property or facility manager</td>
+    <td>Describe a repair/modernization issue</td>
   </tr>
   <tr>
-    <td>Task</td>
-    <td>(2) add issue tasks; (3) find an implementer of the task; (4) to document acts of communication about task; (5) save task communication results; (6) document repair task progress;</td>
-    <td>Control task state/behavior e.g. create/edit/delete task; add task checkpoint; change assigned to a utility service task</td>
+    <td>Document an act</td>
+    <td>Execute task</td>
+    <td>Start task</td>
+    <td>Utility servicce</td>
+    <td>Utily service manager take a task on process</td>
   </tr>
-  <tr>
-    <td>Document</td>
-    <td>(7) get and save result documents of repair task; (8) review task result documents</td>
-    <td>Control work with files of different types(textual: Docs, XML; visual: jpg, png; audio: mp3, wow, etc.)</td>
+<tr>
+    <td>Document an act</td>
+    <td>Execute task</td>
+    <td>Document progress</td>
+    <td>Property or facility manager or utility service</td>
+    <td>Change task details</td>
   </tr>
-</table>
+ </table>
 
 # Activity details
 <p>Activity, state, communication, modify ER, deployment, object lifetime for dependency injection diagrams on-demand.
@@ -137,12 +144,12 @@ Decide on which tiers to distribute the system.</p>
   <th>Details</th>
  </tr>
  <tr>
-  <th>CreateAct</th>
-  <th>Create a new act for a building</th>
-  <th>Property and/or Facility manager</th>
-  <th>Act</th>
-  <th>ActCreated</th>
-  <th>synchronous</th>
+  <td>CreateAct</td>
+  <td>Create a new act for a building</td>
+  <td>Property and/or Facility manager</td>
+  <td>Act</td>
+  <td>ActCreated</td>
+  <td>synchronous</td>
  </tr>
 </table>
 
@@ -188,12 +195,12 @@ Important: as SOAP service is called as a local function, thus there is a depend
   <th>Response</th>
  </tr>
  <tr>
-  <th>/building</th>
-  <th>CreateAct()</th>
-  <th>Post</th>
-  <th>unsafe</th>
-  <th>act, buildingId</th>
-  <th>actId</th>
+  <td>/building</td>
+  <td>CreateAct()</td>
+  <td>Post</td>
+  <td>unsafe</td>
+  <td>act, buildingId</td>
+  <td>actId</td>
  </tr>
 </table>
 
@@ -219,33 +226,33 @@ Choose strategy: "least connections" to find a server with at least a number of 
 The rights matrix can be for resources, processes, UI elements, etc.</p>
 
 # Web API designing
-`    //SOAP interface code`
-    `[ServiceContract]`
-    `public interface IMaintenanceService`
-    `{`
-        `[OperationContract]`
-        `Act GetAct(Guid id);`
-        `[OperationContract]`
-        `Guid CreateAct(Act act, Guid buildingId);`
-    `}`
+    //SOAP interface code
+    [ServiceContract]
+    public interface IMaintenanceService
+    {
+        [OperationContract]
+        Act GetAct(Guid id);
+        [OperationContract]
+        Guid CreateAct(Act act, Guid buildingId);
+    }
 
-    `//REST interface code`
-    `[ServiceContract]`
-    `public interface IMaintenanceService`
-    `{`
-        `[WebGet(UriTemplate = "act/{actID}")] `
-        `[OperationContract]`
-        `Act GetAct(string id);`
+    //REST interface code
+    [ServiceContract]
+    public interface IMaintenanceService
+    {
+        [WebGet(UriTemplate = "act/{actID}")]
+        [OperationContract]
+        Act GetAct(string id);
      
-        `[WebInvoke(Method = "POST", UriTemplate = "act")]`
-        `[OperationContract]`
-        `Guid CreateAct(Act act, string buildingId);`
-    `}`
+        [WebInvoke(Method = "POST", UriTemplate = "act")]
+        [OperationContract]
+        Guid CreateAct(Act act, string buildingId);
+    }
 
 <p>Miniservice Steps</p>
-1. Create act
+1. Create an act
 2. Create act tasks
-3. Add task supported documents
+3. Add task-supported documents
 4. Sign supported documents by e-signature
 
 <p>Logical microservices list</p>
@@ -258,8 +265,8 @@ The rights matrix can be for resources, processes, UI elements, etc.</p>
 1. Act management service: add a name, description, start/end date, etc.
 2. Task management service: add a name, description, start/end date, utility service
 3. Utility management creation: etc. 
-3. Document management service: etc.
-4. Document signing service: etc.
+4. Document management service: etc.
+5. Document signing service: etc.
 
 <p>Architectural styles</p>
 * To work with data models can be used onion architecture and DDD.
@@ -269,5 +276,6 @@ The rights matrix can be for resources, processes, UI elements, etc.</p>
 * For e.g. if all tasks are finished and closed, then act too can be closed too. To notify the facility manager that the act can be closed can be used observer design pattern.
 * To have an ability easily substitute UI or mock databases can be used hexagonal pattern.
 
-Describe each microservice in JTBD style for each developer.
-Attach to a job task a microservice summary, steps, and patterns.
+<p>Describe each microservice in JTBD style for each developer.</p>
+_Attach to a job task a miniservice or microservice summary, steps, and design patterns._
+_Job story: When I get information about a new act I want to document act details incl. tasks So I can monitor act execution of the tasks by utility services._
