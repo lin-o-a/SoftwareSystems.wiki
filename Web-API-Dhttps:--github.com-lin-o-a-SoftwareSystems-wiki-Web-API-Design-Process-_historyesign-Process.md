@@ -105,24 +105,27 @@ IMAGE
 
 # Entities with processes
 <p>Connect entities and processes made upon them</p>
-<details><summary>&#128142;Click to show/hide categories transformation</summary>
 <table>
   <tr>
     <th>Entity</th>
     <th>Processes</th>
+    <th>Detailed Summary</th>
   </tr>
   <tr>
-    <td>Work with act</td>
-    <td>Control act state/behavior e.g. create/edit/delete act; determine if an act is in process or suspended; get information about its tasks</td>
+    <td>Act</td>
+    <td>(1) describe an act; (2) to add act tasks; (6) to document repair progress</td>
+    <td>Control act state/behavior e.g. create/edit/delete act; determine if the act is in process or suspended; get information about its tasks</td>
   </tr>
   <tr>
     <td>Task</td>
+    <td>(2) add issue tasks; (3) find an implementer of the task; (4) to document acts of communication about task; (5) save task communication results; (6) document repair task progress;</td>
     <td>Control task state/behavior e.g. create/edit/delete task; add task checkpoint; change assigned to a utility service task</td>
   </tr>
   <tr>
-    <td>Work with documents</td>
+    <td>Document</td>
+    <td>(7) get and save result documents of repair task; (8) review task result documents</td>
     <td>Control work with files of different types(textual: Docs, XML; visual: jpg, png; audio: mp3, wow, etc.)</td>
   </tr>
 </table>
-</details>
 
+# Categorize 
