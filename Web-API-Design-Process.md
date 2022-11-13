@@ -133,33 +133,42 @@ Ativity, state, communication, modify ER, package diagrams on-demand
   <th>Participants</th>
   <th>Resource(s)</th>
   <th>Events</th>
+  <th>Details</th>
  </tr>
  <tr>
-  <th>Operation Name</th>
-  <th>Description</th>
-  <th>Participants</th>
-  <th>Resource(s)</th>
-  <th>Events</th>
+  <th>CreateAct</th>
+  <th>Create a new act for a building</th>
+  <th>Property and/or Facility manager</th>
+  <th>Act</th>
+  <th>ActCreated</th>
+  <th>Request params: act, buildingId. Return params: actId. Properties: Unsafe, synchronous</th>
  </tr>
 </table>
- 
+
+# Choose the communication type
+RPC(e.g. SOAP) or messaging(e.g. REST)
+SOAP is effective for the company's internal needs because it is not complex. 
+From own experience:
+SOAP adds less complexity and is effective for a company's internal needs.
+Important: as SOAP service is called as a local function, thus there is a dependency on SOAP service interface. If some changes are introduced to the SOAP service, then all consumers of the SOAP service should be notified. It is comfortable if SOAP services are made in one company and it is fast to notify consumers, and their needs are known.
+
+REST is effective because of the asynchronous messaging ability, but REST more complex in implementation, has limited platform support, and needs proprietary protocols.
+
 # Resources
+<p>For REST let's identify the resources
 <table>
  <tr>
-  <th>Property Name</th>
+  <th colspan="2">Act</th>
+ </tr>
+ <tr>
+  <th>Name</th>
+  <th>The unique name</th>
+ </tr>
+ <tr>
   <th>Description</th>
+  <th>The description of the building(s) damage</th>
  </tr>
 </table>
-
-# Web API Service settings
-## Cache
-in-memory, distributed
-
-## Load balancing strategy
-## Monitoring systems
-## Communication details
-Point-to-point, publish-to-point
-## Authorization
 
 # API profile
 <p>For SOAP web service does not consider HTTP method and Safety data</p>
@@ -172,9 +181,36 @@ Point-to-point, publish-to-point
   <th>Request</th>
   <th>Response</th>
  </tr>
+ <tr>
+  <th>Resource path</th>
+  <th>Operation name</th>
+  <th>HTTP method</th>
+  <th>Safety</th>
+  <th>Request</th>
+  <th>Response</th>
+ </tr>
 </table>
 
+# API documentation
+WSDL for SOAP, OpenAPI(Swagger)
+
+# Web API Service settings
+## Cache
+in-memory, distributed
+
+## Load balancing strategy
+## Monitoring systems
+Raygun, Sentry
+## Communication details
+Point-to-point, publish-to-point
+## Authorization
+Identify rights on resources, capabilities
+
 # Web API designing
+SOAP interface code
+
+REST interface code
+
 Function
 Miniservice Steps 
 Macroservice Steps
