@@ -271,7 +271,7 @@ The rights matrix can be for resources, processes, UI elements, etc.</p>
 ## Architectural styles
 * To work with data models can be used onion architecture and DDD.
 * To communicate the services will be built based on event-based architecture
-<img src="https://github.com/lin-o-a/SoftwareSystems/blob/main/ProjectStructure.jpeg" />
+<img src="https://github.com/lin-o-a/SoftwareSystems/blob/main/ProjectArchitecture.jpeg" />
 
 ## Design patterns
 * For e.g. if all tasks are finished and closed, then act too can be closed too. To notify the facility manager that the act can be closed can be used observer design pattern.
