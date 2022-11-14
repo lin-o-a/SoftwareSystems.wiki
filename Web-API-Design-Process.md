@@ -154,6 +154,14 @@ Decide on which tiers to distribute the system.</p>
   <td>ActCreated</td>
   <td>synchronous</td>
  </tr>
+ <tr>
+  <td>AddTask</td>
+  <td>Add a new task to the act of the building</td>
+  <td>Property and/or Facility manager</td>
+  <td>Act, Task</td>
+  <td>TaskAdded</td>
+  <td>synchronous</td>
+ </tr>
 </table>
 
 # Choose the communication type
