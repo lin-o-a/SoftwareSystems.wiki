@@ -55,7 +55,7 @@ A building can be repaired or improved by utility or facility services(any infor
 # Use-case research
 <p>Find more information to check the scenario sufficiency, and add insufficient information.</p>
 <p>Do it by surveying our clients, analyst, and analysis of reliable domain sources:</p>
-<details><summary>&#128142;Click to show/hide research</summary>
+<details><summary>&#128142;Click to show/hide research example</summary>
 <table>
   <tr>
    <th>№</th>
