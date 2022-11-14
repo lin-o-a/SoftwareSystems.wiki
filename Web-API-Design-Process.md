@@ -4,7 +4,6 @@
 <p>to account for the building(s) repair/modernization acts</p>
 
 ## Use-case description
-Get from the PO:
 <p>The client wants to account for building(s) information incl. landlords and tenants. The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
 
