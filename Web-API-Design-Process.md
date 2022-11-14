@@ -134,6 +134,7 @@ A building can be repaired or improved by utility or facility services(any infor
 # Activity details
 <p>Activity, state, communication, modify ER, deployment, object lifetime for dependency injection diagrams on-demand.
 Decide on which tiers to distribute the system.</p>
+<img src="https://github.com/lin-o-a/SoftwareSystems/blob/main/FC8EEF1D-B983-4905-8DB0-A1D0631DF0B6.jpeg" />
 
 # Web API description
 <table>
