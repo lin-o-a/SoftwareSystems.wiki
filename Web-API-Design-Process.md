@@ -1,14 +1,17 @@
 <p>It is an example of a Web API design process that is usual for me</p>
 
 # Use-case
+<p>Get a use-case from a PO or analyst, for e.g.:</p>
 <p>to account for the building(s) repair/modernization acts</p>
 
 ## Use-case description
+<p>Get a use-case description from a PO or analyst:</p>
 <p>The client wants to account for building(s) information incl. landlords and tenants. The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
 
 ## Use-case scenario
-Detailed and structured use-case description
+<p>Create a detailed scenario:</p>
+<p>Detailed and structured use-case description</p>
 <table>
   <tr>
     <th>Successful scenario</th>
