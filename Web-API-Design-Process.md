@@ -215,23 +215,50 @@ Important: as SOAP service is called as a local function, thus there is a depend
 # API documentation
 <p>WSDL for SOAP, OpenAPI(Swagger)</p>
 
-# Web API Service settings
-## Cache
-<p>in-memory(IIS), distributed(Redis database cache)</p>
-
-## Load balancing strategy
-<p>On Azure? RabbitMQ?
-Choose strategy: "least connections" to find a server with at least a number of active connections, "Weighted least connections" to consider a server capacity, and "URL hash" to serve content unique per server(prevent cache duplication).</p>
-
-## Monitoring systems
-<p>Choose monitoring systems to get errors (from active services) on the server(Raygun, Sentry), and a logging system to write down a service unusual activity.</p>
-
-## Communication details
-<p>LAN? WAN? What is the distance to communicate?</p>
+# Web API service and environment
+<p>I've created a checklist and use it for the projects:</p>
+<table>
+ <tr>
+  <th>Question</th>
+  <th>Possible answer</th>
+ </tr>
+ <tr>
+  <th>Do we need a cache mechanism?</th>
+  <td>in-memory(IIS), distributed(Redis database cache)</td>
+ </tr>
+ <tr>
+  <th>Is our web service stateless or stateful?</th>
+  <td>If a client host is responsible for a client application state storing => Web API stateless. If a server and a client are responsible for a state storing => stateful</td>
+ </tr>
+ <tr>
+  <th>What monitoring systems to adopt?</th>
+  <td>To get errors (from active services) on the server(Raygun, Sentry), and a logging system to write down a service unusual activity</td>
+ </tr>
+ <tr>
+  <th>Will we share the service code on a client demand(code-on-demand feature)?</th>
+  <td>Possible answer</td>
+ </tr>
+ <tr>
+  <th>What system load? Do we need to transfer large-grain data or fine-grain? How often? How many clients will interact with a Web API?</th>
+  <td>E.g. for large-grain hypermedia data is used REST services. </td>
+ </tr>
+ <tr>
+  <th>Do We need a load-balancing strategy? What? On what server?</th>
+  <td>On Azure? RabbitMQ? "least connections" to find a server with at least a number of active connections, "Weighted least connections" to consider a server capacity, and "URL hash" to serve content unique per server(prevent cache duplication)</td>
+ </tr>
+ <tr>
+  <th>What network characteristics?</th>
+  <td>Network link throughput, application bandwidth</td>
+ </tr>
+ <tr>
+  <th>What intermediary systems to adopt?</th>
+  <td>Proxy for cache, gateway, etc.</td>
+ </tr>
+</table>
 
 ## Authorization
-<p>Identify rights on resources, and capabilities, and make a matrix of rights.
-The rights matrix can be for resources, processes, UI elements, etc.</p>
+<p>Identify rights on resources, and capabilities, and make a matrix of rights and the roles system.
+The rights matrix and roles system can be for resources, processes, UI elements, etc.</p>
 
 # Web API designing
     //SOAP interface code
