@@ -246,6 +246,14 @@ Important: as SOAP service is called as a local function, thus there is a depend
   <td>On Azure? RabbitMQ? "least connections" to find a server with at least a number of active connections, "Weighted least connections" to consider a server capacity, and "URL hash" to serve content unique per server(prevent cache duplication)</td>
  </tr>
  <tr>
+  <th>How many data will be in a database?</th>
+  <td>Is it a Big Data? Maybe we need a sharding strategy(horizontal - split data range, vertical - split entity data properties, key(hash function) server choice</td>
+ </tr>
+ <tr>
+  <th>Do we need to replicate a database?</th>
+  <td>If yes, then for e.g. can be used Azure geo-replication continuously synch. secondary database.</td>
+ </tr>
+ <tr>
   <th>What network characteristics?</th>
   <td>Network link throughput, application bandwidth</td>
  </tr>
