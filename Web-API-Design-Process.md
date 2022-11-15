@@ -213,7 +213,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 </table>
 
 # API documentation
-<p>WSDL for SOAP, OpenAPI(Swagger)</p>
+<p>WSDL for SOAP. OpenAPI(Swagger) in JSON(JS object notation) or its superset YAML, JSON is effective for data transmitting and human-readable, YAML is not and it is effective for configurations storing</p>
 
 # Web API service and environment
 <p>I've created a checklist and use it for the projects:</p>
@@ -236,7 +236,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
  </tr>
  <tr>
   <th>Will we share the service code on a client demand(code-on-demand feature)?</th>
-  <td>Possible answer</td>
+  <td>Yes if the clients need to enhance our code</td>
  </tr>
  <tr>
   <th>What system load? Do we need to transfer large-grain data or fine-grain? How often? How many clients will interact with a Web API?</th>
