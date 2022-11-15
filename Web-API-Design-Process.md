@@ -192,7 +192,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 </table>
 
 # API profile
-<p>For SOAP web service does not consider Resource path, HTTP method and Safety data</p>
+<p>For SOAP web service does not consider Resource path, HTTP method and Safety columns</p>
 <table>
  <tr>
   <th>Resource path</th>
