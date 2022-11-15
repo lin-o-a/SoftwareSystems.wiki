@@ -213,7 +213,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 </table>
 
 # API documentation
-<p>WSDL for SOAP. OpenAPI(Swagger) in JSON(JS object notation) or its superset YAML, JSON is effective for data transmitting and human-readable, YAML is not and it is effective for configurations storing</p>
+<p>WSDL for SOAP. OpenAPI(now a.k.a. OAS, earlier Swagger) in JSON(JS object notation) or its superset YAML, JSON is effective for data transmitting and human-readable, YAML is not and it is effective for configurations storing</p>
 
 # Web API service and environment
 <p>I've created a checklist and use it for the projects:</p>
@@ -297,10 +297,10 @@ The rights matrix and roles system can be for resources, processes, UI elements,
 4. Document signing service
 
 ## Logical microservices steps
-1. Act management service: add a name, description, start/end date, etc.
-2. Task management service: add a name, description, start/end date, utility service
-3. Utility management creation: etc. 
-4. Document management service: etc.
+1. Act management service: add a name, description, start/end date, and building; attach the act to another building(s), etc.
+2. Task management service: add a name, description, start/end date, type, utility service, state, checkpoint description, report, change/set task implementer
+3. Utility management creation: etc. add a name, salary per hour or task-price list, etc.
+4. Document management service: convert a document to PDF/DOCX, etc.
 5. Document signing service: etc.
 
 ## Architectural styles
