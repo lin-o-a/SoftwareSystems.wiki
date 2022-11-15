@@ -256,17 +256,17 @@ Important: as SOAP service is called as a local function, thus there is a depend
 </table>
 
 <p>More about caching invalidation:</p>
-* "write-through cache" - to write data to cache, then to a database;
-* "write-back cache" - for big data parts to write to cache, then with an interval to a database;
-* "cache aside" - for SELECT(often data read) systems, a client asks cache if nothing, then database;
-* "read-through cache" when cache and database stay consistent.
+<p>"write-through cache" - to write data to cache, then to a database;</p>
+<p>"write-back cache" - for big data parts to write to cache, then with an interval to a database;</p>
+<p>"cache aside" - for SELECT(often data read) systems, a client asks cache if nothing, then database;</p>
+<p>"read-through cache" when cache and database stay consistent.</p>
 
 <p>If cache storage should be evicted, then use such eviction policies:</p>
-* First In First Out - evict first data;
-* Last In First Out - evict recent data;
-* evict Least Recently Used;
-* evict Least Frequently Used;
-* evict by Random Selection.
+<p><b>First In First Out</b> - evict first data.</p>
+<p><b>Last In First Out</b> - evict recent data.</p>
+<p><b>Evict Least Recently Used.</b></p>
+<p>Evict <b>Least Frequently Used.</b></p>
+<p>Evict by <b>Random Selection.</b></p>
 
 ## Authorization
 <p>Identify rights on resources, and capabilities, and make a matrix of rights and the roles system. The rights matrix and roles system can be for resources, processes, UI elements, etc.</p>
