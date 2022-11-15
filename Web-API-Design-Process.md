@@ -261,7 +261,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 <p>If cache storage should be evicted, then use such eviction policies:</p>
 <p><b>First In First Out</b> - evict first data.</p>
 <p><b>Last In First Out</b> - evict recent data.</p>
-<p><b>Evict Least Recently Used.</b></p>
+<p>Evict <b>Least Recently Used.</b></p>
 <p>Evict <b>Least Frequently Used.</b></p>
 <p>Evict by <b>Random Selection.</b></p>
 
