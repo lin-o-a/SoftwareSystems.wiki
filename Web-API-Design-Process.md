@@ -132,8 +132,7 @@ A building can be repaired or improved by utility or facility services(any infor
  </table>
 
 # Activity details
-<p>Activity, state, communication, modify ER, deployment, object lifetime for dependency injection diagrams on-demand.
-Decide on which tiers to distribute the system.</p>
+<p>Activity, state, communication, modify ER, deployment, object lifetime for dependency injection diagrams on-demand. Decide on which tiers to distribute the system.</p>
 <img src="https://github.com/lin-o-a/SoftwareSystems/blob/main/FC8EEF1D-B983-4905-8DB0-A1D0631DF0B6.jpeg" />
 
 # Web API description
@@ -224,7 +223,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
  </tr>
  <tr>
   <th>Do we need a cache mechanism? How to invalidate cache on stale data?</th>
-  <td>in-memory application cache(IIS), distributed(in e.g. Redis database cache). "Write-through", "write-back", "cache aside", or "read-through cache"</td>
+  <td>in-memory application cache(IIS), distributed(in e.g. Redis database cache). "Write-through", "write-back", "cache aside", or "read-through cache </td>
  </tr>
  <tr>
   <th>Is our web service stateless or stateful?</th>
@@ -263,15 +262,14 @@ Important: as SOAP service is called as a local function, thus there is a depend
 * "read-through cache" when cache and database stay consistent.
 
 <p>If cache storage should be evicted, then use such eviction policies:</p>
-* First In First Out - evict first data
-* Last In First Out - evict recent data
-* evict Least Recently Used
-* evict Least Frequently Used
-* evict by Random Selection
+* First In First Out - evict first data;
+* Last In First Out - evict recent data;
+* evict Least Recently Used;
+* evict Least Frequently Used;
+* evict by Random Selection.
 
 ## Authorization
-<p>Identify rights on resources, and capabilities, and make a matrix of rights and the roles system.
-The rights matrix and roles system can be for resources, processes, UI elements, etc.</p>
+<p>Identify rights on resources, and capabilities, and make a matrix of rights and the roles system. The rights matrix and roles system can be for resources, processes, UI elements, etc.</p>
 
 # Web API designing
     //SOAP interface code
