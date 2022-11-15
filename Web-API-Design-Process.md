@@ -166,10 +166,10 @@ Decide on which tiers to distribute the system.</p>
 
 # Choose the communication type
 <p>RPC(e.g. SOAP) or messaging(e.g. REST)</p>
-<p>SOAP is effective for the company's internal needs because it is less complex, because has no asynchronous mechanism. 
+<p>SOAP is effective for the company's internal needs because it is less complex because has no asynchronous mechanism and is called by a standard local call mechanism. SOAP service is fast to emulate for the testing(mock by SOAPUI). SOAP is platform-independent and language-independent.
 Important: as SOAP service is called as a local function, thus there is a dependency on the SOAP service interface(usual coupling between interfaces in an application). If some changes are introduced to the SOAP service, then all consumers of the SOAP service should be notified. It is comfortable if SOAP services are made in one company and it is fast to notify consumers, their needs are known, and consumers can come to ask for implementation clarification.</p>
 
-<p>REST is effective because of the asynchronous messaging ability, but this is the reason why it is more complex in implementation, also it has limited platform support, and needs proprietary protocols.</p>
+<p>REST is effective if we need an asynchronous messaging ability, but this is the reason why it is more complex in implementation, also it has limited platform support, and needs proprietary protocols. But the same as SOAP it can be used by clients from different languages via the Internet and HTTP transport protocol.</p>
 
 <p>Internal infrastructure services such as a database binding service or system health report service can be RPC(SOAP). Other - REST.</p>
 
