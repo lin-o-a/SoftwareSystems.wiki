@@ -223,8 +223,8 @@ Important: as SOAP service is called as a local function, thus there is a depend
   <th>Possible answer</th>
  </tr>
  <tr>
-  <th>Do we need a cache mechanism?</th>
-  <td>in-memory(IIS), distributed(Redis database cache)</td>
+  <th>Do we need a cache mechanism? How to invalidate cache on stale data?</th>
+  <td>in-memory application cache(IIS), distributed(in e.g. Redis database cache). "Write-through", "write-back", "cache aside", or "read-through cache"</td>
  </tr>
  <tr>
   <th>Is our web service stateless or stateful?</th>
@@ -255,6 +255,19 @@ Important: as SOAP service is called as a local function, thus there is a depend
   <td>Proxy for cache, gateway, etc.</td>
  </tr>
 </table>
+
+<p>More about caching invalidation:</p>
+* "write-through cache" - to write data to cache, then to a database;
+* "write-back cache" - for big data parts to write to cache, then with an interval to a database;
+* "cache aside" - for SELECT(often data read) systems, a client asks cache if nothing, then database;
+* "read-through cache" when cache and database stay consistent.
+
+<p>If cache storage should be evicted, then use such eviction policies:</p>
+* First In First Out - evict first data
+* Last In First Out - evict recent data
+* evict Least Recently Used
+* evict Least Frequently Used
+* evict by Random Selection
 
 ## Authorization
 <p>Identify rights on resources, and capabilities, and make a matrix of rights and the roles system.
