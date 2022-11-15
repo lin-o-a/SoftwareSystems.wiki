@@ -122,7 +122,7 @@ A building can be repaired or improved by utility or facility services(any infor
     <td>Utility servicce</td>
     <td>Utily service manager take a task on process</td>
   </tr>
-<tr>
+  <tr>
     <td>Document an act</td>
     <td>Execute task</td>
     <td>Document progress</td>
@@ -176,7 +176,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 <p>For SOAP services can be created a project of WCF type. For REST services - ASP.NET Framework Web App. For both at once - WCF.</p>
 
 # Resources
-<p>For REST let's identify the resources
+<p>For REST let's identify the resources</p>
 <table>
  <tr>
   <th colspan="2">Act</th>
