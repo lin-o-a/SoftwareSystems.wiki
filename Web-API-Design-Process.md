@@ -222,8 +222,8 @@ Important: as SOAP service is called as a local function, thus there is a depend
   <th>Possible answer</th>
  </tr>
  <tr>
-  <th>Do we need a cache mechanism? How to invalidate cache on stale data?</th>
-  <td>in-memory application cache(IIS), distributed(in e.g. Redis database cache). "Write-through", "write-back", "cache aside", or "read-through cache </td>
+  <th>Do we need a cache mechanism? Shared? How to invalidate cache on stale data?</th>
+  <td>in-memory application cache(IIS), distributed(in e.g. Redis database cache). Unshared(local for an app), shared(for the apps). "Write-through", "write-back", "cache aside", or "read-through cache </td>
  </tr>
  <tr>
   <th>Is our web service stateless or stateful?</th>
