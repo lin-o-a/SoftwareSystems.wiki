@@ -263,8 +263,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
  </tr>
 </table>
 
-<p>More about caching invalidation: "write-through cache" - to write data to a cache, then to a database; "write-back cache" - for big data parts to write to cache, then with an interval to a database; "cache aside" - for SELECT(often data read) systems, a client asks cache if nothing, then database;
-"read-through cache" when cache and database stay consistent.</p>
+<p>More about caching invalidation: "write-through cache" - to write data to a cache, then to a database; "write-back cache" - for big data parts to write to cache, then with an interval to a database; "cache aside" - for SELECT(often data read) systems, a client asks cache if nothing, then database(an app write to the cache); "read-through cache" when cache and database stay consistent(external library write to the cache). "write-around" which mixes caching strategies: data is always written to db and read data is going to the cache(for rare data update applications)</p>
 
 <p>If cache storage should be evicted, then use such eviction policies:</p>
 <p><b>First In First Out</b> - evict first data.</p>
