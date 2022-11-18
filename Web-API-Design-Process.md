@@ -215,7 +215,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 <p>WSDL for SOAP. OpenAPI(now a.k.a. OAS, earlier Swagger) in JSON(JS object notation) or its superset YAML, JSON is effective for data transmitting and human-readable, YAML is not and it is effective for configurations storing</p>
 
 # Web API service and environment
-<p>Services communication</p>
+## Communication of the services
 <p>To communicate services can adopt messaging.
 As a MOM system can be used as RabbitMQ message broker.
 To communicate a service(client or producer) sends a message via the MOM system to a server(receiver). A message can be sent to one app(Point-To-Point Pattern) or to multiple(Publish-Subscribe Channel). The RabbitMQ is used like a message bus(pattern) to send messages.
