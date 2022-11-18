@@ -327,7 +327,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 * For e.g. if all tasks are finished and closed, then the act can be closed too. To notify the facility manager that the act can be closed => can be used observer design pattern.
 * To have an ability easily substitute UI or mock databases => can be used hexagonal pattern.
 <p>To choose design patterns I describe them in a system of interrelated patterns(here is a part of it):</p>
-<img src="https://github.com/lin-o-a/SoftwareSystems/blob/main/Architecture.jpeg" />
+<img src="https://github.com/lin-o-a/SoftwareSystems/blob/main/6FE2A7BB-0FF9-46A1-A3C8-CE9582FC7642.jpeg" />
 
 ## Describe each microservice in JTBD style for each developer
 <p>Attach to a job task a miniservice or microservice summary, steps, and design patterns.</p>
