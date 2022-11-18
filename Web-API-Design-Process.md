@@ -326,6 +326,14 @@ Important: as SOAP service is called as a local function, thus there is a depend
 ## Design patterns
 * For e.g. if all tasks are finished and closed, then the act can be closed too. To notify the facility manager that the act can be closed => can be used observer design pattern.
 * To have an ability easily substitute UI or mock databases => can be used hexagonal pattern.
+<p>To choose design patterns I describe them in a system of interrelated patterns(here is a part of it):</p>
+<p>Creational</p>
+1. To describe a family of products use Abstract Factory
+2. To differ a decision of what product to create use Factory Method
+3. To create a product based on other product use Prototype
+4. To create the same product but with different representation use Builder
+5. To limit an amount of possible product families use Singleton
+
 
 ## Describe each microservice in JTBD style for each developer
 <p>Attach to a job task a miniservice or microservice summary, steps, and design patterns.</p>
