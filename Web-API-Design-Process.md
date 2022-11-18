@@ -215,6 +215,15 @@ Important: as SOAP service is called as a local function, thus there is a depend
 <p>WSDL for SOAP. OpenAPI(now a.k.a. OAS, earlier Swagger) in JSON(JS object notation) or its superset YAML, JSON is effective for data transmitting and human-readable, YAML is not and it is effective for configurations storing</p>
 
 # Web API service and environment
+<p>Services communication</p>
+<p>To communicate services can adopt messaging.
+As a MOM system can be used as RabbitMQ message broker.
+To communicate a service(client or producer) sends a message via the MOM system to a server(receiver). A message can be sent to one app(Point-To-Point Pattern) or to multiple(Publish-Subscribe Channel). The RabbitMQ is used like a message bus(pattern) to send messages.
+</p>
+<p>To send a message in a sync way is used Polling Consumer(a client is blocked till the answer). To send a message to a receiver a client: opens a channel(Channel Adapter pattern covers it), defines a queue with a route key, and opens a socket(endpoint - Message Gateway).</p>
+<p>To be sure that a message was delivered used Guaranteed Delivery Pattern(save a message to a store, check if it was sent, if not, then repeat the sending).</p>
+<p>A delivered message may have inappropriate parameter types and a receiver will not work with it, therefore the message can be put by MOM to Invalid Message Channel for a utility monitoring check or to Dead Letter Channel</p>
+
 <p>I've created a checklist and use it for the projects:</p>
 <table>
  <tr>
