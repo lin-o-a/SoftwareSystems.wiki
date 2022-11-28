@@ -255,8 +255,8 @@ To communicate a service(client or producer) sends a message via the MOM system 
   <td>On Azure? RabbitMQ? "least connections" to find a server with at least a number of active connections, "Weighted least connections" to consider a server capacity, and "URL hash" to serve content unique per server(prevent cache duplication)</td>
  </tr>
  <tr>
-  <th>How many data will be in a database?</th>
-  <td>Is it a Big Data? Maybe we need a sharding strategy(horizontal - split data range, vertical - split entity data properties, key(hash function) server choice</td>
+  <th>How much data will be in a database?</th>
+  <td>Is it Big Data? Maybe we need a sharding strategy(horizontal - split data range, vertical - split entity data properties, key(hash function) server choice</td>
  </tr>
  <tr>
   <th>Do we need to replicate a database?</th>
@@ -272,7 +272,7 @@ To communicate a service(client or producer) sends a message via the MOM system 
  </tr>
 </table>
 
-<p>More about caching invalidation: "write-through cache" - to write data to a cache, then to a database; "write-back cache" - for big data parts to write to cache, then with an interval to a database; "cache aside" - for SELECT(often data read) systems, a client asks cache if nothing, then database(an app write to the cache); "read-through cache" when cache and database stay consistent(external library write to the cache). "write-around" which mixes caching strategies: data is always written to db and read data is going to the cache(for rare data update applications)</p>
+<p>More about caching invalidation: "write-through cache" - to write data to a cache, then to a database; "write-back cache" - for big data parts to write to cache, then with an interval to a database; "cache aside" - for SELECT(often data read) systems, a client asks cache if nothing, then database(an app write to the cache); "read-through cache" when cache and database stay consistent(external library write to the cache). "write-around" which mixes caching strategies: data is always written to database and read data is going to the cache(for rare data update applications)</p>
 
 <p>If cache storage should be evicted, then use such eviction policies:</p>
 <p><b>First In First Out</b> - evict first data.</p>
