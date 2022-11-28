@@ -98,6 +98,11 @@ A building can be repaired or improved by utility or facility services(any infor
 # Entities
 <p>Find resources by looking through the research. Some nouns are entities (marked by &#x1F538; symbol)</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png"/>
+<ul>
+  <li>To satisfy 1NF all nested values are extracted to tables e.g. tasks are extracted to a table Task instead writing tasks separated by commas to Issue table Issue</li>
+  <li>Each table made from described entities will have records each of which has an id to satisfy 2NF</li>
+  <li>3NF is satisfied e.g. Task table does not contain File(Document) table values to be without transitive dependency among task data and file data(documents).</li>
+</ul>
 
 # Digital capabilities
 <table>
