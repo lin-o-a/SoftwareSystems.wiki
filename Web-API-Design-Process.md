@@ -217,7 +217,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 # Web API service and environment
 ## Communication of the services
 <p>To communicate services can adopt messaging.
-As a MOM system can be used as <b>RabbitMQ message broker</b>.
+As a MOM system can be used the <b>RabbitMQ message broker</b>.
 To communicate a service(client or producer) sends a message via the MOM system to a server(receiver). A message can be sent to one app(<b>Point-To-Point Pattern</b>) or to multiple(<b>Publish-Subscribe Channel</b>). The RabbitMQ is used like a message bus(pattern) to send messages.
 </p>
 <p>To send a message in a sync way is used <b>Polling Consumer</b>(a client is blocked till the answer). To send a message to a receiver a client: opens a channel(<b>Channel Adapter Pattern</b> covers it), defines a queue with a route key, and opens a socket(endpoint - <b>Message Gateway</b>).</p>
