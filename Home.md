@@ -1,7 +1,7 @@
 Welcome to the SoftwareSystems wiki!
 
-Github articles:
-1. About Web API design process example
+GitHub articles:
+1. About Web API design process
 https://github.com/lin-o-a/SoftwareSystems/wiki/Web-API-Design-Process
 
 2. About SDLC
@@ -11,7 +11,7 @@ https://github.com/lin-o-a/SoftwareSystems/wiki/What-SDLC-is-effective%3F
 https://github.com/lin-o-a/SoftwareSystems/wiki/Miniservice(Cell-based)-architecture
 
 Published articles:
-1. O. Linevych. “Architectural design solution of a client-side in the enterprise-strength system to interact with SOAP web-services”. POLISH JOURNAL OF SCIENCE, 2019. 
+1. O. Linevych. “Architectural design solution of a client-side in the enterprise-strength system to interact with SOAP web services”. POLISH JOURNAL OF SCIENCE, 2019. 
 https://www.poljs.com/wp-content/uploads/2019/06/POLISH-JOURNAL-OF-SCIENCE-%E2%84%9616-2019-VOL.-1.pdf
 
 2. O. Linevych. “Heterogeneous architecture framework for video analysis system”. "Adaptive automatic control systems", № 2’ (39). 2021, http://asac.kpi.ua/article/view/247388
