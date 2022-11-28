@@ -335,7 +335,7 @@ To communicate a service(client or producer) sends a message via the MOM system 
 ## Design patterns
 * For e.g. if all tasks are finished and closed, then the act can be closed too. To notify the facility manager that the act can be closed => can be used observer design pattern.
 * To have an ability easily substitute UI or mock databases => can be used hexagonal pattern.
-<p>To choose design patterns I describe them in a system of interrelated patterns(here is a part of it):</p>
+<p>To choose design patterns I describe them in a system of interrelated patterns:</p>
 <img src="https://github.com/lin-o-a/SoftwareSystems/blob/main/AEB9C41F-09B6-443F-963A-AEABFD9C1723.jpeg" />
 
 ## Describe each microservice in JTBD style for each developer
