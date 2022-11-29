@@ -225,8 +225,7 @@ Important: as SOAP service is called as a local function, thus there is a depend
 ## Communication of the services
 <p>To communicate services can adopt messaging.
 As a MOM system can be used the <b>RabbitMQ message broker</b>.
-To communicate a service(client or producer) sends a message via the MOM system to a server(receiver). A message can be sent to one app(<b>Point-To-Point Pattern</b>) or to multiple(<b>Publish-Subscribe Channel</b>). The RabbitMQ is used like a message bus(pattern) to send messages.
-</p>
+To communicate a service(client or producer) sends a message via the MOM system to a server(receiver). A message can be sent to one app(<b>Point-To-Point Pattern</b>) or to multiple(<b>Publish-Subscribe Channel</b>).</p>
 <p>To send a message in a sync way is used <b>Polling Consumer</b>(a client is blocked till the answer). To send a message to a receiver a client: opens a channel(<b>Channel Adapter Pattern</b> covers it), defines a queue with a route key, and opens a socket(endpoint - <b>Message Gateway</b>).</p>
 <p>To be sure that a message was delivered use <b>Guaranteed Delivery Pattern</b>(save a message to a store, check if it was sent, if not, then repeat the sending).</p>
 <p>A delivered message may have inappropriate parameter types and a receiver will not work with it, therefore the message can be put by MOM to <b>Invalid Message Channel</b> for a utility monitoring check or to <b>Dead Letter Channel</b></p>
