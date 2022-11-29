@@ -10,6 +10,8 @@ https://github.com/lin-o-a/SoftwareSystems/wiki/What-SDLC-is-effective%3F
 3. About balanced architecture - miniservices(monolith mixed with microservices)
 https://github.com/lin-o-a/SoftwareSystems/wiki/Miniservice(Cell-based)-architecture
 
+3. Property management architectural solution https://github.com/lin-o-a/SoftwareSystems/wiki/Property-management-architectural-solution
+
 Published articles:
 1. O. Linevych. “Architectural design solution of a client-side in the enterprise-strength system to interact with SOAP web services”. POLISH JOURNAL OF SCIENCE, 2019. 
 https://www.poljs.com/wp-content/uploads/2019/06/POLISH-JOURNAL-OF-SCIENCE-%E2%84%9616-2019-VOL.-1.pdf
