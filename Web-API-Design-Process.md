@@ -1,7 +1,7 @@
 <p>It is an example of a Web API design process that is usual for me</p>
 
 # Use-case
-<p>Get a use-case from a PO or analyst, for e.g.:</p>
+<p>Get a use-case from a PO or an analyst, for e.g.:</p>
 <p>to account for the building(s) repair/modernization acts</p>
 
 ## Use-case description
